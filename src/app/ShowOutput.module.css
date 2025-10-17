@@ -1,0 +1,71 @@
+.card {
+  background: #ffffff;
+  height: 90vh;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  max-width: 800px;
+  transition: all 0.3s ease-in-out;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #c1c1c1 #f1f1f1;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.heading {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #222;
+  text-align: center;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.infoGrid p {
+  font-size: 0.95rem;
+  color: #444;
+  background: #f9f9f9;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.imageContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+  background: #fafafa;
+}
+
+.canvas {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #777;
+  padding: 20px;
+}
+
+.error {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ef4444;
+  padding: 20px;
+}
